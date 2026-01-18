@@ -1,0 +1,7 @@
+
+{% block date %}
+  {%for post in posts%}
+    <h1>{{post.id}}</h1>
+    <p>{{post.date_posted}}</p>
+   {%endfor%}
+{% endblock date%}
